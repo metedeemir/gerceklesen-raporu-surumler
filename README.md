@@ -71,8 +71,7 @@ Dosyalar [son sürüm sayfasının](https://github.com/metedeemir/gerceklesen-ra
 1. `Setup` dosyasını çalıştır.
 2. SmartScreen uyarısı çıkarsa **Ek bilgi → Yine de çalıştır**'a bas.
 
-> [!NOTE]
-> Bu uyarılar, programda Apple ve Microsoft'un ücretli geliştirici sertifikası olmadığı için çıkar. Programı yalnızca bu sayfadan indir.
+Bu uyarılar, programda Apple ve Microsoft'un ücretli geliştirici sertifikası olmadığı için çıkar. Programı yalnızca bu sayfadan indir.
 
 ## Güncelleme
 
